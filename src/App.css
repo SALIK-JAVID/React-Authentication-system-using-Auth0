@@ -1,0 +1,11 @@
+.header-text {
+
+color: rgb(14, 12, 13);
+font-family: Arial, Helvetica, sans-serif;
+display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center;     /* Centers vertically */
+  height: 50px;
+}
+
+
